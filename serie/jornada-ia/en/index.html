@@ -1,34 +1,35 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>From chat to agent: 4 sequences to really get into AI</title>
 <meta name="description" content="Overview of the From chat to agent series: why chat hits a wall, the 4 sequences (OSWork, Jarvis, queues, and automated social media), the right order, and where to start today. Open and free.">
-<link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-/serie/jornada-ia/en/">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/serie/jornada-ia/"><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/serie/jornada-ia/en/"><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/serie/jornada-ia/es/">
+<link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/serie/jornada-ia/en/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/serie/jornada-ia/"><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/serie/jornada-ia/en/"><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/serie/jornada-ia/es/">
 <meta property="og:title" content="From chat to agent: 4 sequences to really get into AI">
 <meta property="og:description" content="Overview of the From chat to agent series: why chat hits a wall, the 4 sequences (OSWork, Jarvis, queues, and automated social media), the right order, and where to start today. Open and free.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-/serie/assets/serie-jornada-ia-en.jpg">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/serie/assets/serie-jornada-ia-en.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light pre .k{color:#f0c070}
-  body.light .btn{background:#FACC15}
+  body.light pre .k{color:#aa85b1}
+  body.light .btn{background:#6C67BD}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -55,7 +56,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:860px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -91,8 +92,8 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:30px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
-  body.light .step .b{background:#FACC15}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  body.light .step .b{background:#6C67BD}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex-list{list-style:none;margin:.4em 0 .8em;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 18px;font-size:.93rem}
@@ -108,13 +109,13 @@
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:4px}
 
-  .pular{position:absolute;left:-999px}.pular:focus{left:12px;top:12px;z-index:99;background:var(--amb);color:#1a1206;padding:.4em .8em;border-radius:10px}
+  .pular{position:absolute;left:-999px}.pular:focus{left:12px;top:12px;z-index:99;background:var(--amb);color:#0a0a14;padding:.4em .8em;border-radius:10px}
   nav.topo .lang a{padding:.2em .45em}
   .seqnav{border-bottom:1px solid var(--line);background:var(--bg2)}
   .seqnav .wrap{display:flex;gap:6px;overflow-x:auto;padding:8px 22px;scrollbar-width:thin}
   .seqnav a{white-space:nowrap;color:var(--mut);font-family:Sora;font-weight:600;font-size:.85rem;padding:.35em .85em;border-radius:999px;border:1px solid transparent}
   .seqnav a:hover{color:var(--txt)} .seqnav a.on{color:var(--amb);border-color:var(--line);background:var(--card)}
-  body.light .seqnav a.on{color:#1a1a22;background:#FEF9C3;border-color:#EAB308}
+  body.light .seqnav a.on{color:#1a1a22;background:#6C67BD;border-color:#6C67BD}
   .txt{max-width:74ch;margin:.2em 0 1.2em}
   .note{margin:1.4em 0 0}
   .pedido{margin:1em 0;padding:16px 20px;border:1px solid var(--line);border-radius:12px;background:var(--card);font-size:1.05rem;max-width:74ch}
@@ -125,7 +126,7 @@
   .pills .pill{font-size:.92rem;color:var(--txt);padding:.45em 1em;margin:0;font-family:Sora;font-weight:600}
   .grid{margin:.4em 0 1.2em}
   .lado-a h3{color:var(--mut)} .lado-b{border-color:rgba(250,204,21,.45)} .lado-b h3{color:var(--amb)}
-  body.light .lado-b{border-color:#EAB308} body.light .lado-b h3{color:#1a1a22}
+  body.light .lado-b{border-color:#6C67BD} body.light .lado-b h3{color:#1a1a22}
   .tabela{overflow-x:auto;margin:.4em 0 1.4em;border:1px solid var(--line);border-radius:14px}
   table{border-collapse:collapse;width:100%;font-size:.95rem}
   th,td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top}
@@ -135,8 +136,8 @@
   .player{margin:1.2em 0 1em;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#000;aspect-ratio:16/9;position:relative}
   .player video{width:100%;height:100%;display:block}
   .player.pendente img{width:100%;height:100%;object-fit:cover;display:block;opacity:.35}
-  .player .aviso{position:absolute;inset:auto 0 0 0;padding:22px 24px;background:linear-gradient(transparent,rgba(0,0,0,.85) 40%);color:#e9e9ee;display:flex;flex-direction:column;gap:4px}
-  .player .aviso b{font-family:Sora;font-size:1.15rem;color:#FACC15}
+  .player .aviso{position:absolute;inset:auto 0 0 0;padding:22px 24px;background:linear-gradient(transparent,rgba(0,0,0,.85) 40%);color:#e8e6e0;display:flex;flex-direction:column;gap:4px}
+  .player .aviso b{font-family:Sora;font-size:1.15rem;color:#6C67BD}
   .player .aviso span{max-width:62ch;font-size:.95rem}
   .roteiro{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:4px 20px}
   .roteiro summary{cursor:pointer;font-family:Sora;font-weight:600;padding:14px 0}
@@ -152,7 +153,7 @@
   @media(max-width:700px){.exs{grid-template-columns:1fr}}
   a.card{display:block;color:var(--txt);transition:border-color .15s}
   a.card:hover{border-color:var(--amb)}
-  a.mat h3{color:var(--amb)} body.light a.mat h3{color:#854d0e}
+  a.mat h3{color:var(--amb)} body.light a.mat h3{color:#6C67BD}
   .seqcard{padding:0;overflow:hidden}
   .seqcard img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border-bottom:1px solid var(--line)}
   .seqcard .num{margin:16px 20px .5em}
@@ -164,9 +165,9 @@
   .pn{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:14px;padding:14px 18px;color:var(--txt);min-width:0;flex:1;max-width:48%}
   .pn.dir{text-align:right;margin-left:auto} .pn small{color:var(--mut)} .pn b{font-family:Sora}
   .pn:hover{border-color:var(--amb)}
-  body.light a{color:#854d0e} body.light .btn{color:#1a1206}
-  body.light .chip{color:#854d0e}
-  body.light .amb{color:#1a1a22;background:linear-gradient(transparent 55%,#FACC15 55%)}
+  body.light a{color:#6C67BD} body.light .btn{color:#0a0a14}
+  body.light .chip{color:#6C67BD}
+  body.light .amb{color:#1a1a22;background:linear-gradient(transparent 55%,#6C67BD 55%)}
   @media(max-width:520px){.wrap{padding:0 16px}.seqnav .wrap{padding:8px 16px}}
   .hero figure img{height:auto}
 </style>
@@ -204,21 +205,21 @@
 <section id="video"><div class="wrap">
   <span class="chip">The video</span>
   <h2>From chat to agent: 4 sequences to really get into AI</h2>
-  <div class="player"><video controls preload="metadata" playsinline poster="../../assets/serie-jornada-ia-en.jpg"><source src="https://github.com/linnoff88-dev/arckhe-jornada-agentes/releases/download/video-v2.0.0/jornada-jornada-ia-16x9.mp4" type="video/mp4"><track default kind="subtitles" src="https://linnoff88-dev.github.io/arckhe-/serie/vtt/jornada-ia-en.vtt" srclang="en" label="English"></video></div>
+  <div class="player"><video controls preload="metadata" playsinline poster="../../assets/serie-jornada-ia-en.jpg"><source src="https://github.com/linnoff88-dev/arckhe-jornada-agentes/releases/download/video-v2.0.0/jornada-jornada-ia-16x9.mp4" type="video/mp4"><track default kind="subtitles" src="https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/serie/vtt/jornada-ia-en.vtt" srclang="en" label="English"></video></div>
   
 </div></section>
 
 <section id="como-funciona"><div class="wrap"><span class="chip">The problem</span><h2>Chat hits a wall. The system keeps going.</h2><p class="sub">In chat, you're the driver the whole time. When you close the window, the work stops.</p><div class="grid g2"><div class="card lado-a"><h3>In chat</h3><ul><li>You ask, copy, paste, and adjust.</li><li>The AI can't see your files.</li><li>It forgets what you explained yesterday.</li><li>Close the window and the work stops.</li></ul></div><div class="card lado-b"><h3>With an agent</h3><ul><li>You give it the task and check the result.</li><li>It reads and writes files in your folder.</li><li>It reads the project rules every time it starts.</li><li>It keeps working while you do something else.</li></ul></div></div><p class="note">The shift isn't about learning a new model. It's about <b>changing where you work</b>: from chat to the system.</p></div></section><section id="sequencias"><div class="wrap"><span class="chip">The 4 sequences</span><h2>The whole path, one step at a time</h2><p class="sub">Each step builds on the previous one. Click a sequence to see its page.</p><div class="grid g4 seqs"><a class="card seqcard" href="../../seq1-oswork/en/"><img src="../../assets/serie-seq1-oswork-en.jpg" alt="" loading="lazy"><span class="num">1</span><h3>OSWork: from chat to the terminal</h3><p>Folders, markdown, AGENTS.md, and an agent (Claude Code or Codex) working inside your folder.</p></a><a class="card seqcard" href="../../seq2-jarvis/en/"><img src="../../assets/serie-seq2-jarvis-en.jpg" alt="" loading="lazy"><span class="num">2</span><h3>Your Jarvis with INTELECTO</h3><p>Your own assistant on Telegram, with memory and a personality you choose.</p></a><a class="card seqcard" href="../../seq3-filas/en/"><img src="../../assets/serie-seq3-filas-en.jpg" alt="" loading="lazy"><span class="num">3</span><h3>Queues: send ten tasks and go to sleep</h3><p>ARCKHÉccbot saves each task, resumes if it stops, and waits at the gate when it needs you.</p></a><a class="card seqcard" href="../../seq4-redes/en/"><img src="../../assets/serie-seq4-redes-en.jpg" alt="" loading="lazy"><span class="num">4</span><h3>The viral channel for your niche</h3><p>r7e, promoavatar, and xviral: finviral, saudeviral, and advviral publishing with sources on screen.</p></a></div></div></section><section id="ordem"><div class="wrap"><span class="chip">The order matters</span><h2>No magic</h2><p class="sub">There is no "render while you sleep" if the system doesn't run correctly.</p><div class="flow"><span>Folders and terminal</span><span class="arr" aria-hidden="true">→</span><span>Assistant</span><span class="arr" aria-hidden="true">→</span><span>Queue</span><span class="arr" aria-hidden="true">→</span><span>Automated social media</span></div><p class="txt">If you skip sequence 1, you'll get stuck on the other three. Folders, the terminal, and simple commands are the foundation for everything that follows: Jarvis needs a configuration file and a key stored in the right place, the queue needs an organized project, and the automated channel needs a queue and an approval gate.</p><div class="tabela"><table><thead><tr><th>Where you are today</th><th>Start with</th></tr></thead><tbody><tr><td>I only use chat (ChatGPT, Claude, Gemini)</td><td><a href="../../seq1-oswork/en/">Sequence 1 · OSWork</a></td></tr><tr><td>I already use the terminal and Claude Code or Codex</td><td><a href="../../seq2-jarvis/en/">Sequence 2 · your Jarvis</a></td></tr><tr><td>I already have an assistant running</td><td><a href="../../seq3-filas/en/">Sequence 3 · queues</a></td></tr><tr><td>I already have a queue and want to publish</td><td><a href="../../seq4-redes/en/">Sequence 4 · social media</a></td></tr></tbody></table></div></div></section>
 
 <section id="materiais"><div class="wrap"><span class="chip">Materials</span><h2>Courses, projects, and guides</h2>
-<p class="sub">Everything is open and free. Start with the first item on the list.</p><div class="grid g3"><a class="card mat" href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener"><h3>Agents Journey Guide →</h3><p>all 23 exercises in one place</p></a><a class="card mat" href="https://linnoff88-dev.github.io/arckhe-/" target="_blank" rel="noopener"><h3>OSWork Quick →</h3><p>the first step, in seven lessons</p></a><a class="card mat" href="https://eventos.ARCKHÉ.pro/do-chat-ao-agente/" target="_blank" rel="noopener"><h3>From chat to agent event area →</h3><p>ARCKHÉ events</p></a><a class="card mat" href="https://github.com/linnoff88-dev/jornada-agentes" target="_blank" rel="noopener"><h3>GitHub repository →</h3><p>exercises and a home-built queue</p></a></div></div></section>
+<p class="sub">Everything is open and free. Start with the first item on the list.</p><div class="grid g3"><a class="card mat" href="https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/" target="_blank" rel="noopener"><h3>Agents Journey Guide →</h3><p>all 23 exercises in one place</p></a><a class="card mat" href="https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/" target="_blank" rel="noopener"><h3>OSWork Quick →</h3><p>the first step, in seven lessons</p></a><a class="card mat" href="https://eventos.ARCKHÉ.pro/do-chat-ao-agente/" target="_blank" rel="noopener"><h3>From chat to agent event area →</h3><p>ARCKHÉ events</p></a><a class="card mat" href="https://github.com/linnoff88-dev/arckhe-jornada-agentes" target="_blank" rel="noopener"><h3>GitHub repository →</h3><p>exercises and a home-built queue</p></a></div></div></section>
 
 <section class="cta-final"><div class="wrap"><h2>Start with sequence 1 today</h2><p>The courses, guides, and projects for each sequence are on ARCKHÉ AI, open and free. Move beyond chat and start creating your agents.</p>
 <a class="btn" href="../../seq1-oswork/en/">Go to sequence 1 →</a></div></section>
 
 <div class="prevnext"><div class="wrap"><span></span><a class="pn dir" href="../../seq1-oswork/en/"><small>Next →</small><b>1 · OSWork</b></a></div></div>
 </main>
-<footer><div class="wrap">"From chat to agent" series · ARCKHÉ · open and free content · <a href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a> · <a href="https://github.com/linnoff88-dev/jornada-agentes" target="_blank" rel="noopener">GitHub</a></div></footer>
+<footer><div class="wrap">"From chat to agent" series · ARCKHÉ · open and free content · <a href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a> · <a href="https://github.com/linnoff88-dev/arckhe-jornada-agentes" target="_blank" rel="noopener">GitHub</a></div></footer>
 <script>
 (function(){var b=document.body,k='jornada-tema';try{if(localStorage.getItem(k)==='light')b.classList.add('light')}catch(e){}
 var t=document.getElementById('tgl');if(t)t.addEventListener('click',function(){b.classList.toggle('light');

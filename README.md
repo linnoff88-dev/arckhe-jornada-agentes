@@ -1,68 +1,55 @@
-ï»¿# Jornada dos Agentes ê¢â¬â do chat ao criador de agentes
+# Jornada dos Agentes — do chat ao criador de agentes
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
+[![Do chat ao criador de agentes](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/)
 
-**ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
+## O que é
 
-[![Do chat ao criador de agentes](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
+Este repositório reúne os exercícios da série ARCKHÉ AI "Do chat ao criador de agentes". São quatro sequências, em ordem: usar o agente no terminal, montar um assistente pessoal pelo Telegram, colocar tarefas numa fila que roda sozinha e automatizar redes sociais com aprovação sua. Serve para quem já usa o chat da IA e quer que ela trabalhe por conta própria. Cada exercício tem um "pronto quando" que diz se você terminou. Você precisa de um computador, do terminal e do Claude Code ou do Codex.
 
-## O que êÂ©
+## 📖 Guia de uso
 
-Este repositêÂ³rio reêÂºne os exercêÂ­cios da sêÂ©rie ARCKHÉ "Do chat ao criador de agentes". SêÂ£o quatro sequêÂªncias, em ordem: usar o agente no terminal, montar um assistente pessoal pelo Telegram, colocar tarefas numa fila que roda sozinha e automatizar redes sociais com aprovaêÂ§êÂ£o sua. Serve para quem jêÂ¡ usa o chat da IA e quer que ela trabalhe por conta prêÂ³pria. Cada exercêÂ­cio tem um "pronto quando" que diz se vocêÂª terminou. VocêÂª precisa de um computador, do terminal e do Claude Code ou do Codex.
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/**
 
-## ê°Å¸ââ Guia de uso
+## As 4 sequências
 
-Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/**
+A ordem importa: sem a sequência 1, as outras não ficam de pé. Sem milagre: o sistema precisa rodar correto antes de rodar sozinho.
 
-## As 4 sequêÂªncias
-
-A ordem importa: sem a sequêÂªncia 1, as outras nêÂ£o ficam de pêÂ©. Sem milagre: o sistema precisa rodar correto antes de rodar sozinho.
-
-| # | SequêÂªncia | ExercêÂ­cios | Base |
+| # | Sequência | Exercícios | Base |
 |---|---|---|---|
-| 1 | Do chat para o terminal (OSWork) | [exercicios/01-oswork.md](exercicios/01-oswork.md) | [curso](https://linnoff88-dev.github.io/arckhe-/) êÂ· [êÂ¡rea](https://eventos.ARCKHÉ.pro/oswork/) |
-| 2 | Crie o seu Jarvis (INTELECTO) | [exercicios/02-jarvis.md](exercicios/02-jarvis.md) | [INTELECTO](https://linnoff88-dev.github.io/arckhe-/) êÂ· [curso](https://linnoff88-dev.github.io/arckhe-/) êÂ· [êÂ¡rea](https://eventos.ARCKHÉ.pro/jarvis/) |
-| 3 | Filas de agentes (ARCKHÉccbot) | [exercicios/03-filas.md](exercicios/03-filas.md) | [guia](https://linnoff88-dev.github.io/arckhe-/guia/) êÂ· [curso](https://eventos.ARCKHÉ.pro/ARCKHÉccbot.html) |
-| 4 | Redes sociais no automêÂ¡tico | [exercicios/04-redes.md](exercicios/04-redes.md) | [reel7etapas](https://linnoff88-dev.github.io/arckhe-/guia/) êÂ· [promoavatar](https://linnoff88-dev.github.io/arckhe-/guia/) êÂ· [promoavatar3](https://linnoff88-dev.github.io/arckhe-/guia/) êÂ· [finviral](https://linnoff88-dev.github.io/arckhe-/guia/) êÂ· [saudeviral](https://linnoff88-dev.github.io/arckhe-/guia/) êÂ· [advviral](https://linnoff88-dev.github.io/arckhe-/guia/) |
+| 1 | Do chat para o terminal (OSWork) | [exercicios/01-oswork.md](exercicios/01-oswork.md) | [curso](https://linnoff88-dev.github.io/arckhe-jornada-agentes/oswork-quick/) · [área](https://linnoff88-dev.github.io/arckhe-jornada-agentes/oswork/) |
+| 2 | Crie o seu Jarvis (INTELECTO) | [exercicios/02-jarvis.md](exercicios/02-jarvis.md) | [INTELECTO](https://linnoff88-dev.github.io/arckhe-jornada-agentes/intelecto/) · [curso](https://linnoff88-dev.github.io/arckhe-jornada-agentes/intelecto-curso/) · [área](https://linnoff88-dev.github.io/arckhe-jornada-agentes/jarvis/) |
+| 3 | Filas de agentes (arckheccbot) | [exercicios/03-filas.md](exercicios/03-filas.md) | [guia](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) · [curso](https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckheccbot.html) |
+| 4 | Redes sociais no automático | [exercicios/04-redes.md](exercicios/04-redes.md) | [reel7etapas](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) · [promoavatar](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) · [promoavatar3](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) · [finviral](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) · [saudeviral](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) · [advviral](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) |
 
-PêÂ¡gina da sêÂ©rie: https://eventos.ARCKHÉ.pro/do-chat-ao-agente/
+Página da série: https://linnoff88-dev.github.io/arckhe-jornada-agentes/do-chat-ao-agente/
 
 ## Fila caseira
 
-`ferramentas/fila-caseira.sh` êÂ© uma fila mêÂ­nima para entender a ideia antes do ARCKHÉccbot: cada arquivo em `entrada/` vira uma tarefa, a resposta vai para `feito/`, o erro vai para `falhou/`, e uma rodada interrompida retoma de onde parou.
+`ferramentas/fila-caseira.sh` é uma fila mínima para entender a ideia antes do arckheccbot: cada arquivo em `entrada/` vira uma tarefa, a resposta vai para `feito/`, o erro vai para `falhou/`, e uma rodada interrompida retoma de onde parou.
 
 ```bash
 mkdir -p fila/entrada
-echo "Resuma em 5 linhas o que êÂ© uma fila de tarefas." > fila/entrada/01.md
+echo "Resuma em 5 linhas o que é uma fila de tarefas." > fila/entrada/01.md
 echo "Liste 3 riscos de deixar um agente rodando sozinho." > fila/entrada/02.md
-./ferramentas/fila-caseira.sh fila          # motor padrêÂ£o: claude
+./ferramentas/fila-caseira.sh fila          # motor padrão: claude
 ./ferramentas/fila-caseira.sh fila codex    # ou o Codex
 ```
 
-## VêÂ­deos
+## Vídeos
 
-Cinco vêÂ­deos (abertura + um por sequêÂªncia), cada um com a sua pêÂ¡gina explicativa em [serie/](https://linnoff88-dev.github.io/arckhe-/serie/jornada-ia/) (PT/EN/ES). Roteiros: [videos/roteiros.md](videos/roteiros.md).
+Cinco vídeos (abertura + um por sequência), cada um com a sua página explicativa em [serie/](https://linnoff88-dev.github.io/arckhe-jornada-agentes/serie/jornada-ia/) (PT/EN/ES). Roteiros: [videos/roteiros.md](videos/roteiros.md).
 
 ## Estrutura
 
 ```
-exercicios/            exercêÂ­cios em PT (en/ e es/ traduzidos)
+exercicios/            exercícios em PT (en/ e es/ traduzidos)
 ferramentas/           fila-caseira.sh
-guia/                  pêÂ¡gina do guia (PT, en/, es/)
-videos/roteiros.md     roteiros dos 5 vêÂ­deos
+guia/                  página do guia (PT, en/, es/)
+videos/roteiros.md     roteiros dos 5 vídeos
 ```
 
 ---
 
-Tudo aberto e gratuito no **[ARCKHÉ AI](https://ARCKHÉ AI)**.
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+Tudo aberto e gratuito no **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-jornada-agentes)**.

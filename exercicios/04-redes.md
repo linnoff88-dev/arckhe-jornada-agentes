@@ -1,7 +1,7 @@
 # Sequência 4 — Redes sociais no automático (r7e, promoavatar, xviral)
 
 **Objetivo:** montar o canal do seu nicho que publica com regularidade, com números, fontes e o seu rosto, e com você aprovando o que importa.
-**Base:** reel7etapas (https://linnoff88-dev.github.io/arckhe-/guia/), promoavatar (https://linnoff88-dev.github.io/arckhe-/guia/), promoavatar3 (https://linnoff88-dev.github.io/arckhe-/guia/), finviral (https://linnoff88-dev.github.io/arckhe-/guia/), saudeviral (https://linnoff88-dev.github.io/arckhe-/guia/) e advviral (https://linnoff88-dev.github.io/arckhe-/guia/).
+**Base:** reel7etapas (https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/), promoavatar (https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/), promoavatar3 (https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/), finviral (https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/), saudeviral (https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) e advviral (https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/).
 **Pré-requisito:** Sequências 1, 2 e 3. Sem fila e sem portêo, automatizar rede social vira postar errado mais rápido.
 
 ---

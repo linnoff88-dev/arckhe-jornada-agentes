@@ -1,34 +1,35 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sequência 1 — Do chat para o terminal: OSWork</title>
 <meta name="description" content="Sequência 1 da série Do chat ao agente: o terminal, as pastas, o AGENTS.md, a primeira tarefa para o agente, Git e segredos fora do texto. Com vídeo, exercícios e o curso OSWork, aberto e gratuito.">
-<link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-/serie/seq1-oswork/">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/serie/seq1-oswork/"><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/serie/seq1-oswork/en/"><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/serie/seq1-oswork/es/">
+<link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/serie/seq1-oswork/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/serie/seq1-oswork/"><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/serie/seq1-oswork/en/"><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/serie/seq1-oswork/es/">
 <meta property="og:title" content="Sequência 1 — Do chat para o terminal: OSWork">
 <meta property="og:description" content="Sequência 1 da série Do chat ao agente: o terminal, as pastas, o AGENTS.md, a primeira tarefa para o agente, Git e segredos fora do texto. Com vídeo, exercícios e o curso OSWork, aberto e gratuito.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-/serie/assets/serie-seq1-oswork.jpg">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/serie/assets/serie-seq1-oswork.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light pre .k{color:#f0c070}
-  body.light .btn{background:#FACC15}
+  body.light pre .k{color:#aa85b1}
+  body.light .btn{background:#6C67BD}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -55,7 +56,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:860px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -91,8 +92,8 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:30px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
-  body.light .step .b{background:#FACC15}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  body.light .step .b{background:#6C67BD}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex-list{list-style:none;margin:.4em 0 .8em;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 18px;font-size:.93rem}
@@ -108,13 +109,13 @@
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:4px}
 
-  .pular{position:absolute;left:-999px}.pular:focus{left:12px;top:12px;z-index:99;background:var(--amb);color:#1a1206;padding:.4em .8em;border-radius:10px}
+  .pular{position:absolute;left:-999px}.pular:focus{left:12px;top:12px;z-index:99;background:var(--amb);color:#0a0a14;padding:.4em .8em;border-radius:10px}
   nav.topo .lang a{padding:.2em .45em}
   .seqnav{border-bottom:1px solid var(--line);background:var(--bg2)}
   .seqnav .wrap{display:flex;gap:6px;overflow-x:auto;padding:8px 22px;scrollbar-width:thin}
   .seqnav a{white-space:nowrap;color:var(--mut);font-family:Sora;font-weight:600;font-size:.85rem;padding:.35em .85em;border-radius:999px;border:1px solid transparent}
   .seqnav a:hover{color:var(--txt)} .seqnav a.on{color:var(--amb);border-color:var(--line);background:var(--card)}
-  body.light .seqnav a.on{color:#1a1a22;background:#FEF9C3;border-color:#EAB308}
+  body.light .seqnav a.on{color:#1a1a22;background:#6C67BD;border-color:#6C67BD}
   .txt{max-width:74ch;margin:.2em 0 1.2em}
   .note{margin:1.4em 0 0}
   .pedido{margin:1em 0;padding:16px 20px;border:1px solid var(--line);border-radius:12px;background:var(--card);font-size:1.05rem;max-width:74ch}
@@ -125,7 +126,7 @@
   .pills .pill{font-size:.92rem;color:var(--txt);padding:.45em 1em;margin:0;font-family:Sora;font-weight:600}
   .grid{margin:.4em 0 1.2em}
   .lado-a h3{color:var(--mut)} .lado-b{border-color:rgba(250,204,21,.45)} .lado-b h3{color:var(--amb)}
-  body.light .lado-b{border-color:#EAB308} body.light .lado-b h3{color:#1a1a22}
+  body.light .lado-b{border-color:#6C67BD} body.light .lado-b h3{color:#1a1a22}
   .tabela{overflow-x:auto;margin:.4em 0 1.4em;border:1px solid var(--line);border-radius:14px}
   table{border-collapse:collapse;width:100%;font-size:.95rem}
   th,td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top}
@@ -135,8 +136,8 @@
   .player{margin:1.2em 0 1em;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#000;aspect-ratio:16/9;position:relative}
   .player video{width:100%;height:100%;display:block}
   .player.pendente img{width:100%;height:100%;object-fit:cover;display:block;opacity:.35}
-  .player .aviso{position:absolute;inset:auto 0 0 0;padding:22px 24px;background:linear-gradient(transparent,rgba(0,0,0,.85) 40%);color:#e9e9ee;display:flex;flex-direction:column;gap:4px}
-  .player .aviso b{font-family:Sora;font-size:1.15rem;color:#FACC15}
+  .player .aviso{position:absolute;inset:auto 0 0 0;padding:22px 24px;background:linear-gradient(transparent,rgba(0,0,0,.85) 40%);color:#e8e6e0;display:flex;flex-direction:column;gap:4px}
+  .player .aviso b{font-family:Sora;font-size:1.15rem;color:#6C67BD}
   .player .aviso span{max-width:62ch;font-size:.95rem}
   .roteiro{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:4px 20px}
   .roteiro summary{cursor:pointer;font-family:Sora;font-weight:600;padding:14px 0}
@@ -152,7 +153,7 @@
   @media(max-width:700px){.exs{grid-template-columns:1fr}}
   a.card{display:block;color:var(--txt);transition:border-color .15s}
   a.card:hover{border-color:var(--amb)}
-  a.mat h3{color:var(--amb)} body.light a.mat h3{color:#854d0e}
+  a.mat h3{color:var(--amb)} body.light a.mat h3{color:#6C67BD}
   .seqcard{padding:0;overflow:hidden}
   .seqcard img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border-bottom:1px solid var(--line)}
   .seqcard .num{margin:16px 20px .5em}
@@ -164,9 +165,9 @@
   .pn{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:14px;padding:14px 18px;color:var(--txt);min-width:0;flex:1;max-width:48%}
   .pn.dir{text-align:right;margin-left:auto} .pn small{color:var(--mut)} .pn b{font-family:Sora}
   .pn:hover{border-color:var(--amb)}
-  body.light a{color:#854d0e} body.light .btn{color:#1a1206}
-  body.light .chip{color:#854d0e}
-  body.light .amb{color:#1a1a22;background:linear-gradient(transparent 55%,#FACC15 55%)}
+  body.light a{color:#6C67BD} body.light .btn{color:#0a0a14}
+  body.light .chip{color:#6C67BD}
+  body.light .amb{color:#1a1a22;background:linear-gradient(transparent 55%,#6C67BD 55%)}
   @media(max-width:520px){.wrap{padding:0 16px}.seqnav .wrap{padding:8px 16px}}
   .hero figure img{height:auto}
 </style>
@@ -193,7 +194,7 @@
     <span class="chip">Sequência 1 de 4 · Terminal</span>
     <h1>Um agente dentro das <span class="amb">suas pastas</span></h1>
     <p class="lead">Com meia dúzia de comandos você sai do chat e coloca o Claude Code ou o Codex para trabalhar nos seus arquivos.</p>
-    <div class="cta"><a class="btn" href="#video">Assistir ao vídeo ↓</a><a class="btn ghost" href="https://linnoff88-dev.github.io/arckhe-/" target="_blank" rel="noopener">Abrir o OSWork Quick →</a></div>
+    <div class="cta"><a class="btn" href="#video">Assistir ao vídeo ↓</a><a class="btn ghost" href="https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/" target="_blank" rel="noopener">Abrir o OSWork Quick →</a></div>
   </div>
   <figure><img src="../assets/serie-seq1-oswork.jpg" alt="Sequência 1 — Do chat para o terminal: OSWork" width="1400" height="788"></figure>
 </div></header>
@@ -204,7 +205,7 @@
 <section id="video"><div class="wrap">
   <span class="chip">O vídeo</span>
   <h2>Sequência 1 — Do chat para o terminal: OSWork</h2>
-  <div class="player"><video controls preload="metadata" playsinline poster="../assets/serie-seq1-oswork.jpg"><source src="https://github.com/linnoff88-dev/arckhe-jornada-agentes/releases/download/video-v2.0.0/jornada-seq1-oswork-16x9.mp4" type="video/mp4"><track default kind="subtitles" src="https://linnoff88-dev.github.io/arckhe-/serie/vtt/seq1-oswork.vtt" srclang="pt" label="Português"></video></div>
+  <div class="player"><video controls preload="metadata" playsinline poster="../assets/serie-seq1-oswork.jpg"><source src="https://github.com/linnoff88-dev/arckhe-jornada-agentes/releases/download/video-v2.0.0/jornada-seq1-oswork-16x9.mp4" type="video/mp4"><track default kind="subtitles" src="https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/serie/vtt/seq1-oswork.vtt" srclang="pt" label="Português"></video></div>
   <details class="roteiro"><summary>O roteiro do vídeo, cena por cena</summary><ol><li><span class="cn">Cena 1</span><b>Um agente dentro das suas pastas</b><p>Com meia dúzia de comandos você sai do chat e coloca um agente para trabalhar dentro das suas pastas. Essa é a sequência um, o OSWork, e ela separa quem usa inteligência artificial de quem cria com ela. Neste vídeo: por que o chat trava, os passos do terminal, e no fim, o primeiro pedido para o seu agente.</p></li><li><span class="cn">Cena 2</span><b>Você vira o carteiro</b><p>No chat, a inteligência artificial nêo enxerga os seus arquivos, esquece o que você explicou ontem, e cada resposta precisa ser copiada e colada. Você vira o carteiro entre a janela e o seu trabalho. O OSWork mostra o caminho em três janelas: o Chat, o Work e o Desktop. E depois o terminal, onde o agente mora.</p></li><li><span class="cn">Cena 3</span><b>Só outra janela</b><p>O terminal assusta, mas é só outra janela. Você digita um comando e ele responde. Com seis comandos você navega: ver onde está, listar, entrar numa pasta, voltar, criar uma pasta, abrir um arquivo. Nêo é programar. É andar pelas suas pastas sem o mouse.</p></li><li><span class="cn">Cena 4</span><b>Uma pasta, um AGENTS.md</b><p>O segredo está nas pastas. Uma pasta por projeto, e dentro dela arquivos de texto em markdown. Um deles é o AGENTS ponto MD: as regras do projeto, quem você é, o que pode e o que nêo pode. O agente lê esse arquivo toda vez que começa. É como entregar o manual para um funcionário novo.</p></li><li><span class="cn">Cena 5</span><b>Você dá a tarefa</b><p>Agora o agente. Você entra na pasta do projeto e chama o Claude Code ou o Codex. Pede: crie uma página simples sobre mim e um arquivo com as regras deste projeto. Os arquivos aparecem na pasta. Você nêo programou nada. Deu a tarefa, conferiu o resultado e decidiu. Isso é gestêo.</p></li><li><span class="cn">Cena 6</span><b>Git, segredos e VPS</b><p>Depois vem a segurança. O Git guarda cada versêo, e se o agente errar, você volta. As chaves e senhas ficam fora do texto, num arquivo de segredos. E no fim do percurso, o Telegram vira a interface, e uma VPS deixa o agente rodando mesmo com o seu computador desligado.</p></li><li><span class="cn">Cena 7</span><b>O degrau que destrava tudo</b><p>Esse é o degrau que destrava as outras três sequências: o Jarvis, as filas e as redes no automático. O OSWork completo, comando por comando, está no ARCKHÉ ponto CLUB, aberto e gratuito. Abra o terminal hoje, crie a sua primeira pasta, e dê a primeira tarefa para o seu agente.</p></li></ol></details>
 </div></section>
 
@@ -229,14 +230,14 @@ git commit -m "primeira versêo"
 git restore index.html</pre></div></section>
 <section id="exercicios"><div class="wrap"><span class="chip">Pratique</span><h2>Exercícios desta sequência</h2><p class="sub">Faça na ordem. Cada exercício tem um "pronto quando": só passe para o próximo quando ele for verdade.</p><ol class="exs"><li class="card"><span class="num">E1</span><div><h3>Sua primeira pasta pelo terminal <small>· 10 min</small></h3><p><b>Pronto quando:</b> você chega até a pasta só pelo terminal e sabe dizer em que pasta está.</p></div></li><li class="card"><span class="num">E2</span><div><h3>O manual do funcionário: AGENTS.md <small>· 15 min</small></h3><p><b>Pronto quando:</b> o arquivo existe e tem pelo menos três regras escritas por você.</p></div></li><li class="card"><span class="num">E3</span><div><h3>A primeira tarefa <small>· 15 min</small></h3><p><b>Pronto quando:</b> a página abre no navegador e você pediu pelo menos uma correçêo ao agente.</p></div></li><li class="card"><span class="num">E4</span><div><h3>A rede de segurança: Git <small>· 20 min</small></h3><p><b>Pronto quando:</b> você desfez uma mudança do agente com um comando, sem pânico.</p></div></li><li class="card"><span class="num">E5</span><div><h3>Segredo nêo entra no texto <small>· 10 min</small></h3><p><b>Pronto quando:</b> o git status nêo mostra o .env.</p></div></li><li class="card"><span class="num">E6</span><div><h3>O agente lê os seus arquivos <small>· 20 min</small></h3><p><b>Pronto quando:</b> você achou no original pelo menos duas das frases citadas no resumo.</p></div></li></ol><p><a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-jornada-agentes/blob/main/exercicios/01-oswork.md" target="_blank" rel="noopener">Abrir os exercícios completos →</a></p></div></section>
 <section id="materiais"><div class="wrap"><span class="chip">Materiais</span><h2>Cursos, projetos e guias</h2>
-<p class="sub">Tudo aberto e gratuito. Comece pelo primeiro da lista.</p><div class="grid g3"><a class="card mat" href="https://linnoff88-dev.github.io/arckhe-/" target="_blank" rel="noopener"><h3>OSWork Quick →</h3><p>o caminho curto, em sete aulas</p></a><a class="card mat" href="https://linnoff88-dev.github.io/arckhe-/" target="_blank" rel="noopener"><h3>OSWork v6.2 →</h3><p>passo a passo para iniciantes, com cmd e VPS</p></a><a class="card mat" href="https://linnoff88-dev.github.io/arckhe-/videos/" target="_blank" rel="noopener"><h3>Vídeos do OSWork no terminal →</h3><p>a aula em vídeo</p></a><a class="card mat" href="https://eventos.ARCKHÉ.pro/oswork/" target="_blank" rel="noopener"><h3>Área OSWork →</h3><p>eventos ARCKHÉ</p></a><a class="card mat" href="https://eventos.ARCKHÉ.pro/do-chat-ao-agente/" target="_blank" rel="noopener"><h3>Área do evento →</h3><p>eventos.ARCKHÉ.pro</p></a></div></div></section>
+<p class="sub">Tudo aberto e gratuito. Comece pelo primeiro da lista.</p><div class="grid g3"><a class="card mat" href="https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/" target="_blank" rel="noopener"><h3>OSWork Quick →</h3><p>o caminho curto, em sete aulas</p></a><a class="card mat" href="https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/" target="_blank" rel="noopener"><h3>OSWork v6.2 →</h3><p>passo a passo para iniciantes, com cmd e VPS</p></a><a class="card mat" href="https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/videos/" target="_blank" rel="noopener"><h3>Vídeos do OSWork no terminal →</h3><p>a aula em vídeo</p></a><a class="card mat" href="https://eventos.ARCKHÉ.pro/oswork/" target="_blank" rel="noopener"><h3>Área OSWork →</h3><p>eventos ARCKHÉ</p></a><a class="card mat" href="https://eventos.ARCKHÉ.pro/do-chat-ao-agente/" target="_blank" rel="noopener"><h3>Área do evento →</h3><p>eventos.ARCKHÉ.pro</p></a></div></div></section>
 
 <section class="cta-final"><div class="wrap"><h2>Abra o terminal hoje</h2><p>Esse é o degrau que destrava o Jarvis, as filas e as redes no automático. Crie a sua primeira pasta e dê a primeira tarefa para o seu agente.</p>
-<a class="btn" href="https://linnoff88-dev.github.io/arckhe-/" target="_blank" rel="noopener">Abrir o OSWork Quick →</a></div></section>
+<a class="btn" href="https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/" target="_blank" rel="noopener">Abrir o OSWork Quick →</a></div></section>
 
 <div class="prevnext"><div class="wrap"><a class="pn" href="../jornada-ia/"><small>← Anterior</small><b>Visêo geral</b></a><a class="pn dir" href="../seq2-jarvis/"><small>Próxima →</small><b>2 · Jarvis</b></a></div></div>
 </main>
-<footer><div class="wrap">Série "Do chat ao agente" · ARCKHÉ · conteúdo aberto e gratuito · <a href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a> · <a href="https://github.com/linnoff88-dev/jornada-agentes" target="_blank" rel="noopener">GitHub</a></div></footer>
+<footer><div class="wrap">Série "Do chat ao agente" · ARCKHÉ · conteúdo aberto e gratuito · <a href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a> · <a href="https://github.com/linnoff88-dev/arckhe-jornada-agentes" target="_blank" rel="noopener">GitHub</a></div></footer>
 <script>
 (function(){var b=document.body,k='jornada-tema';try{if(localStorage.getItem(k)==='light')b.classList.add('light')}catch(e){}
 var t=document.getElementById('tgl');if(t)t.addEventListener('click',function(){b.classList.toggle('light');

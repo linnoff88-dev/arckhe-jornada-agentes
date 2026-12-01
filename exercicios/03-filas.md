@@ -1,7 +1,7 @@
 # Sequência 3 — Filas de agentes (ARCKHÉccbot)
 
 **Objetivo:** mandar várias tarefas, sair de perto, e encontrar o trabalho feito, com portêo onde precisa de você.
-**Base:** ARCKHÉccbot (https://linnoff88-dev.github.io/arckhe-/guia/) e curso https://eventos.ARCKHÉ.pro/ARCKHÉccbot.html
+**Base:** ARCKHÉccbot (https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) e curso https://eventos.ARCKHÉ.pro/ARCKHÉccbot.html
 **Pré-requisito:** Sequências 1 e 2.
 
 ---

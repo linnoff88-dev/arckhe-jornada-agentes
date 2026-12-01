@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![From chat to agent builder](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![From chat to agent builder](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/en/)
 
 ## What it is
 
@@ -10,7 +10,7 @@ This repository brings together the exercises from the ARCKHÉ series "From chat
 
 ## 📖 Guide
 
-Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/en/**
 
 ## The 4 sequences
 
@@ -18,10 +18,10 @@ Order matters: without sequence 1, the others cannot stand. No miracles: the sys
 
 | # | Sequence | Exercises | Based on |
 |---|---|---|---|
-| 1 | From chat to the terminal (OSWork) | [exercicios/en/01-oswork.md](exercicios/en/01-oswork.md) | [course](https://linnoff88-dev.github.io/arckhe-/) · [area](https://eventos.ARCKHÉ.pro/oswork/) |
-| 2 | Build your Jarvis (INTELECTO) | [exercicios/en/02-jarvis.md](exercicios/en/02-jarvis.md) | [INTELECTO](https://linnoff88-dev.github.io/arckhe-/) · [course](https://linnoff88-dev.github.io/arckhe-/) · [area](https://eventos.ARCKHÉ.pro/jarvis/) |
-| 3 | Agent queues (ARCKHÉccbot) | [exercicios/en/03-filas.md](exercicios/en/03-filas.md) | [guide](https://linnoff88-dev.github.io/arckhe-/guia/) · [course](https://eventos.ARCKHÉ.pro/ARCKHÉccbot.html) |
-| 4 | Social media on autopilot | [exercicios/en/04-redes.md](exercicios/en/04-redes.md) | [reel7etapas](https://linnoff88-dev.github.io/arckhe-/guia/) · [promoavatar](https://linnoff88-dev.github.io/arckhe-/guia/) · [promoavatar3](https://linnoff88-dev.github.io/arckhe-/guia/) · [finviral](https://linnoff88-dev.github.io/arckhe-/guia/) · [saudeviral](https://linnoff88-dev.github.io/arckhe-/guia/) · [advviral](https://linnoff88-dev.github.io/arckhe-/guia/) |
+| 1 | From chat to the terminal (OSWork) | [exercicios/en/01-oswork.md](exercicios/en/01-oswork.md) | [course](https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/) · [area](https://eventos.ARCKHÉ.pro/oswork/) |
+| 2 | Build your Jarvis (INTELECTO) | [exercicios/en/02-jarvis.md](exercicios/en/02-jarvis.md) | [INTELECTO](https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/) · [course](https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/) · [area](https://eventos.ARCKHÉ.pro/jarvis/) |
+| 3 | Agent queues (ARCKHÉccbot) | [exercicios/en/03-filas.md](exercicios/en/03-filas.md) | [guide](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) · [course](https://eventos.ARCKHÉ.pro/ARCKHÉccbot.html) |
+| 4 | Social media on autopilot | [exercicios/en/04-redes.md](exercicios/en/04-redes.md) | [reel7etapas](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) · [promoavatar](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) · [promoavatar3](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) · [finviral](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) · [saudeviral](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) · [advviral](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) |
 
 Series page: https://eventos.ARCKHÉ.pro/do-chat-ao-agente/en/
 
@@ -39,7 +39,7 @@ echo "List 3 risks of leaving an agent running on its own." > fila/entrada/02.md
 
 ## Videos
 
-Five videos (opening + one per sequence), each with its own explanatory page in [serie/](https://linnoff88-dev.github.io/arckhe-/serie/jornada-ia/en/) (PT/EN/ES). Scripts (in Portuguese): [videos/roteiros.md](videos/roteiros.md).
+Five videos (opening + one per sequence), each with its own explanatory page in [serie/](https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/serie/jornada-ia/en/) (PT/EN/ES). Scripts (in Portuguese): [videos/roteiros.md](videos/roteiros.md).
 
 ## Layout
 

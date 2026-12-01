@@ -1,7 +1,7 @@
 # Sequence 4 — Social media on autopilot (r7e, promoavatar, xviral)
 
 **Objective:** build a channel in your niche that posts regularly, with numbers, sources, and your face, while you approve what matters.
-**Based on:** reel7etapas (https://linnoff88-dev.github.io/arckhe-/guia/), promoavatar (https://linnoff88-dev.github.io/arckhe-/guia/), promoavatar3 (https://linnoff88-dev.github.io/arckhe-/guia/), finviral (https://linnoff88-dev.github.io/arckhe-/guia/), saudeviral (https://linnoff88-dev.github.io/arckhe-/guia/) and advviral (https://linnoff88-dev.github.io/arckhe-/guia/).
+**Based on:** reel7etapas (https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/), promoavatar (https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/), promoavatar3 (https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/), finviral (https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/), saudeviral (https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) and advviral (https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/).
 **Prerequisite:** Sequences 1, 2 and 3. Without a queue and a gate, automating social media just lets you post the wrong thing faster.
 
 ---

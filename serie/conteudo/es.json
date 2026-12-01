@@ -132,12 +132,12 @@
       "materials": [
         {
           "label": "Guia da Jornada de los Agentes",
-          "href": "https://linnoff88-dev.github.io/arckhe-/guia/",
+          "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/",
           "note": "los 23 ejercicios en un solo lugar"
         },
         {
           "label": "OSWork Quick",
-          "href": "https://linnoff88-dev.github.io/arckhe-/",
+          "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/",
           "note": "El primer paso, en siete lecciones"
         },
         {
@@ -147,7 +147,7 @@
         },
         {
           "label": "Repositorio en GitHub",
-          "href": "https://github.com/linnoff88-dev/jornada-agentes",
+          "href": "https://github.com/linnoff88-dev/arckhe-jornada-agentes",
           "note": "ejercicios y una cola casera"
         }
       ],
@@ -348,17 +348,17 @@
       "materials": [
         {
           "label": "OSWork Quick",
-          "href": "https://linnoff88-dev.github.io/arckhe-/",
+          "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/",
           "note": "El camino corto, en siete lecciones"
         },
         {
           "label": "OSWork v6.2",
-          "href": "https://linnoff88-dev.github.io/arckhe-/",
+          "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/",
           "note": "paso a paso para principiantes, con cmd y VPS"
         },
         {
           "label": "Vídeos do OSWork no Terminal",
-          "href": "https://linnoff88-dev.github.io/arckhe-/videos/",
+          "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/videos/",
           "note": "la lección en video"
         },
         {
@@ -370,7 +370,7 @@
       "cta_title": "Abre la terminal hoy",
       "cta_text": "Este es el paso que desbloquea Jarvis, las colas y las redes automáticas. Crea tu primera carpeta y dale la primera tarea a tu agente.",
       "cta_label": "Abrir OSWork Quick",
-      "cta_href": "https://linnoff88-dev.github.io/arckhe-/"
+      "cta_href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/"
     },
     "seq2-jarvis": {
       "nav": "2 · Jarvis",
@@ -537,17 +537,17 @@
       "materials": [
         {
           "label": "INTELECTO",
-          "href": "https://linnoff88-dev.github.io/arckhe-/",
+          "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/",
           "note": "el proyecto y la instalación"
         },
         {
           "label": "Curso INTELECTO",
-          "href": "https://linnoff88-dev.github.io/arckhe-/",
+          "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/",
           "note": "cómo funciona por dentro"
         },
         {
           "label": "Videos de instalación",
-          "href": "https://linnoff88-dev.github.io/arckhe-/videos/",
+          "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/videos/",
           "note": "paso a paso en video"
         },
         {
@@ -559,7 +559,7 @@
       "cta_title": "Instálalo y ponle un nombre",
       "cta_text": "El siguiente paso es darle trabajo de verdad: colas de tareas, en la secuencia 3.",
       "cta_label": "Abrir INTELECTO",
-      "cta_href": "https://linnoff88-dev.github.io/arckhe-/"
+      "cta_href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/"
     },
     "seq3-filas": {
       "nav": "3 · Colas",
@@ -708,7 +708,7 @@
       "materials": [
         {
           "label": "Guía de ARCKHÉccbot",
-          "href": "https://linnoff88-dev.github.io/arckhe-/guia/",
+          "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/",
           "note": "instalación y arquitectura"
         },
         {
@@ -725,7 +725,7 @@
       "cta_title": "Arma tu cola",
       "cta_text": "Con la cola funcionando, puedes poner las redes sociales en automático: secuencia 4.",
       "cta_label": "Abrir la guía de ARCKHÉccbot",
-      "cta_href": "https://linnoff88-dev.github.io/arckhe-/guia/"
+      "cta_href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/"
     },
     "seq4-redes": {
       "nav": "4 · Redes",
@@ -878,39 +878,39 @@
       "materials": [
         {
           "label": "r7e · Reel de 7 etapas",
-          "href": "https://linnoff88-dev.github.io/arckhe-/guia/",
+          "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/",
           "note": "el modelo de disparadores"
         },
         {
           "label": "promoavatar",
-          "href": "https://linnoff88-dev.github.io/arckhe-/guia/",
+          "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/",
           "note": "un video por público"
         },
         {
           "label": "promoavatar3",
-          "href": "https://linnoff88-dev.github.io/arckhe-/guia/",
+          "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/",
           "note": "alcance, autoridad y promoción"
         },
         {
           "label": "finviral",
-          "href": "https://linnoff88-dev.github.io/arckhe-/guia/",
+          "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/",
           "note": "finanzas"
         },
         {
           "label": "saudeviral",
-          "href": "https://linnoff88-dev.github.io/arckhe-/guia/",
+          "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/",
           "note": "salud"
         },
         {
           "label": "advviral",
-          "href": "https://linnoff88-dev.github.io/arckhe-/guia/",
+          "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/",
           "note": "derecho"
         }
       ],
       "cta_title": "Elige tu nicho",
       "cta_text": "Usa finviral como modelo y pon tu primer canal en automático, con una puerta de aprobación durante la primera semana.",
       "cta_label": "Abrir finviral",
-      "cta_href": "https://linnoff88-dev.github.io/arckhe-/guia/"
+      "cta_href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/"
     }
   }
 }

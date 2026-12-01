@@ -79,10 +79,10 @@
       ],
       "exercises": [],
       "materials": [
-        {"label": "Guia da Jornada dos Agentes", "href": "https://linnoff88-dev.github.io/arckhe-/guia/", "note": "os 23 exercícios em um lugar"},
-        {"label": "OSWork Quick", "href": "https://linnoff88-dev.github.io/arckhe-/", "note": "o primeiro degrau, em sete aulas"},
+        {"label": "Guia da Jornada dos Agentes", "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/", "note": "os 23 exercícios em um lugar"},
+        {"label": "OSWork Quick", "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/", "note": "o primeiro degrau, em sete aulas"},
         {"label": "Área Do chat ao agente", "href": "https://eventos.ARCKHÉ.pro/do-chat-ao-agente/", "note": "eventos ARCKHÉ"},
-        {"label": "Repositório no GitHub", "href": "https://github.com/linnoff88-dev/jornada-agentes", "note": "exercícios e fila caseira"}
+        {"label": "Repositório no GitHub", "href": "https://github.com/linnoff88-dev/arckhe-jornada-agentes", "note": "exercícios e fila caseira"}
       ],
       "cta_title": "Comece hoje pela sequência 1",
       "cta_text": "Os cursos, os guias e os projetos de cada sequência estêo no ARCKHÉ AI, abertos e gratuitos. Saia do chat e comece a criar os seus agentes.",
@@ -173,15 +173,15 @@
         {"n": "E6", "title": "O agente lê os seus arquivos", "time": "20 min", "ready": "você achou no original pelo menos duas das frases citadas no resumo."}
       ],
       "materials": [
-        {"label": "OSWork Quick", "href": "https://linnoff88-dev.github.io/arckhe-/", "note": "o caminho curto, em sete aulas"},
-        {"label": "OSWork v6.2", "href": "https://linnoff88-dev.github.io/arckhe-/", "note": "passo a passo para iniciantes, com cmd e VPS"},
-        {"label": "Vídeos do OSWork no terminal", "href": "https://linnoff88-dev.github.io/arckhe-/videos/", "note": "a aula em vídeo"},
+        {"label": "OSWork Quick", "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/", "note": "o caminho curto, em sete aulas"},
+        {"label": "OSWork v6.2", "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/", "note": "passo a passo para iniciantes, com cmd e VPS"},
+        {"label": "Vídeos do OSWork no terminal", "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/videos/", "note": "a aula em vídeo"},
         {"label": "Área OSWork", "href": "https://eventos.ARCKHÉ.pro/oswork/", "note": "eventos ARCKHÉ"}
       ],
       "cta_title": "Abra o terminal hoje",
       "cta_text": "Esse é o degrau que destrava o Jarvis, as filas e as redes no automático. Crie a sua primeira pasta e dê a primeira tarefa para o seu agente.",
       "cta_label": "Abrir o OSWork Quick",
-      "cta_href": "https://linnoff88-dev.github.io/arckhe-/"
+      "cta_href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/"
     },
     "seq2-jarvis": {
       "nav": "2 · Jarvis",
@@ -254,15 +254,15 @@
         {"n": "E6", "title": "Uma rotina de verdade", "time": "20 min", "ready": "você usou 5 dias seguidos e anotou o que melhorar."}
       ],
       "materials": [
-        {"label": "INTELECTO", "href": "https://linnoff88-dev.github.io/arckhe-/", "note": "o projeto e a instalaçêo"},
-        {"label": "Curso INTELECTO", "href": "https://linnoff88-dev.github.io/arckhe-/", "note": "como ele funciona por dentro"},
-        {"label": "Vídeos da instalaçêo", "href": "https://linnoff88-dev.github.io/arckhe-/videos/", "note": "passo a passo em vídeo"},
+        {"label": "INTELECTO", "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/", "note": "o projeto e a instalaçêo"},
+        {"label": "Curso INTELECTO", "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/", "note": "como ele funciona por dentro"},
+        {"label": "Vídeos da instalaçêo", "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/videos/", "note": "passo a passo em vídeo"},
         {"label": "Área JARVIS", "href": "https://eventos.ARCKHÉ.pro/jarvis/", "note": "eventos ARCKHÉ"}
       ],
       "cta_title": "Instale o seu e dê um nome a ele",
       "cta_text": "O próximo passo é dar trabalho de verdade para ele: filas de tarefas, na sequência 3.",
       "cta_label": "Abrir o INTELECTO",
-      "cta_href": "https://linnoff88-dev.github.io/arckhe-/"
+      "cta_href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/"
     },
     "seq3-filas": {
       "nav": "3 · Filas",
@@ -332,14 +332,14 @@
         {"n": "E5", "title": "O portêo", "time": "30 min", "ready": "você recusou ou corrigiu pelo menos um texto antes de aprovar."}
       ],
       "materials": [
-        {"label": "Guia do ARCKHÉccbot", "href": "https://linnoff88-dev.github.io/arckhe-/guia/", "note": "instalaçêo e arquitetura"},
+        {"label": "Guia do ARCKHÉccbot", "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/", "note": "instalaçêo e arquitetura"},
         {"label": "Curso ARCKHÉCCBOT", "href": "https://eventos.ARCKHÉ.pro/ARCKHÉccbot.html", "note": "com o fluxo promoavatar"},
         {"label": "Fila caseira", "href": "https://github.com/linnoff88-dev/arckhe-jornada-agentes/blob/main/ferramentas/fila-caseira.sh", "note": "a ideia em 30 linhas"}
       ],
       "cta_title": "Monte a sua fila",
       "cta_text": "Com a fila de pé, dá para colocar as redes sociais no automático: a sequência 4.",
       "cta_label": "Abrir o guia do ARCKHÉccbot",
-      "cta_href": "https://linnoff88-dev.github.io/arckhe-/guia/"
+      "cta_href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/"
     },
     "seq4-redes": {
       "nav": "4 · Redes",
@@ -407,17 +407,17 @@
         {"n": "E6", "title": "O portêo antes de publicar", "time": "1 semana", "ready": "3 dias seguidos sem precisar recusar."}
       ],
       "materials": [
-        {"label": "r7e · reel de 7 etapas", "href": "https://linnoff88-dev.github.io/arckhe-/guia/", "note": "o modelo de gatilhos"},
-        {"label": "promoavatar", "href": "https://linnoff88-dev.github.io/arckhe-/guia/", "note": "um vídeo por público"},
-        {"label": "promoavatar3", "href": "https://linnoff88-dev.github.io/arckhe-/guia/", "note": "alcance, autoridade e promocional"},
-        {"label": "finviral", "href": "https://linnoff88-dev.github.io/arckhe-/guia/", "note": "finanças"},
-        {"label": "saudeviral", "href": "https://linnoff88-dev.github.io/arckhe-/guia/", "note": "saúde"},
-        {"label": "advviral", "href": "https://linnoff88-dev.github.io/arckhe-/guia/", "note": "direito"}
+        {"label": "r7e · reel de 7 etapas", "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/", "note": "o modelo de gatilhos"},
+        {"label": "promoavatar", "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/", "note": "um vídeo por público"},
+        {"label": "promoavatar3", "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/", "note": "alcance, autoridade e promocional"},
+        {"label": "finviral", "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/", "note": "finanças"},
+        {"label": "saudeviral", "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/", "note": "saúde"},
+        {"label": "advviral", "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/", "note": "direito"}
       ],
       "cta_title": "Escolha o seu nicho",
       "cta_text": "Use o finviral como molde e coloque o seu primeiro canal no automático, com portêo de aprovaçêo na primeira semana.",
       "cta_label": "Abrir o finviral",
-      "cta_href": "https://linnoff88-dev.github.io/arckhe-/guia/"
+      "cta_href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/"
     }
   }
 }

@@ -13,7 +13,7 @@ import html, json, pathlib, re
 AQUI = pathlib.Path(__file__).resolve().parent
 ORDEM = ["jornada-ia", "seq1-oswork", "seq2-jarvis", "seq3-filas", "seq4-redes"]
 LANGS = ["pt", "en", "es"]
-BASE = "https://linnoff88-dev.github.io/arckhe-/serie/"
+BASE = "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/serie/"
 EX_DIR = {"pt": "", "en": "en/", "es": "es/"}
 AREA = {"pt": "https://eventos.ARCKHÉ.pro/do-chat-ao-agente/",
         "en": "https://eventos.ARCKHÉ.pro/do-chat-ao-agente/en/",
@@ -215,7 +215,7 @@ def pagina(pid, lang, C, roteiro, videos):
 
 <div class="prevnext"><div class="wrap">{prev}{nxt}</div></div>
 </main>
-<footer><div class="wrap">{ui['footer']} · <a href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a> · <a href="https://github.com/linnoff88-dev/jornada-agentes" target="_blank" rel="noopener">GitHub</a></div></footer>
+<footer><div class="wrap">{ui['footer']} · <a href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a> · <a href="https://github.com/linnoff88-dev/arckhe-jornada-agentes" target="_blank" rel="noopener">GitHub</a></div></footer>
 {JS}
 </body>
 </html>

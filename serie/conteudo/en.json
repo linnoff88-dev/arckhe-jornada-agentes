@@ -132,12 +132,12 @@
       "materials": [
         {
           "label": "Agents Journey Guide",
-          "href": "https://linnoff88-dev.github.io/arckhe-/guia/",
+          "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/",
           "note": "all 23 exercises in one place"
         },
         {
           "label": "OSWork Quick",
-          "href": "https://linnoff88-dev.github.io/arckhe-/",
+          "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/",
           "note": "the first step, in seven lessons"
         },
         {
@@ -147,7 +147,7 @@
         },
         {
           "label": "GitHub repository",
-          "href": "https://github.com/linnoff88-dev/jornada-agentes",
+          "href": "https://github.com/linnoff88-dev/arckhe-jornada-agentes",
           "note": "exercises and a home-built queue"
         }
       ],
@@ -348,17 +348,17 @@
       "materials": [
         {
           "label": "OSWork Quick",
-          "href": "https://linnoff88-dev.github.io/arckhe-/",
+          "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/",
           "note": "the short path, in seven lessons"
         },
         {
           "label": "OSWork v6.2",
-          "href": "https://linnoff88-dev.github.io/arckhe-/",
+          "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/",
           "note": "step by step for beginners, with cmd and VPS"
         },
         {
           "label": "OSWork terminal videos",
-          "href": "https://linnoff88-dev.github.io/arckhe-/videos/",
+          "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/videos/",
           "note": "the video lesson"
         },
         {
@@ -370,7 +370,7 @@
       "cta_title": "Open the terminal today",
       "cta_text": "This is the step that unlocks Jarvis, queues, and automated social media. Create your first folder and give your agent its first task.",
       "cta_label": "Open OSWork Quick",
-      "cta_href": "https://linnoff88-dev.github.io/arckhe-/"
+      "cta_href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/"
     },
     "seq2-jarvis": {
       "nav": "2 · Jarvis",
@@ -537,17 +537,17 @@
       "materials": [
         {
           "label": "INTELECTO",
-          "href": "https://linnoff88-dev.github.io/arckhe-/",
+          "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/",
           "note": "the project and setup"
         },
         {
           "label": "INTELECTO course",
-          "href": "https://linnoff88-dev.github.io/arckhe-/",
+          "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/",
           "note": "how it works under the hood"
         },
         {
           "label": "Setup videos",
-          "href": "https://linnoff88-dev.github.io/arckhe-/videos/",
+          "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/videos/",
           "note": "step-by-step video"
         },
         {
@@ -559,7 +559,7 @@
       "cta_title": "Install it and give it a name",
       "cta_text": "Next, give it real work to do: task queues, in sequence 3.",
       "cta_label": "Open INTELECTO",
-      "cta_href": "https://linnoff88-dev.github.io/arckhe-/"
+      "cta_href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/"
     },
     "seq3-filas": {
       "nav": "3 · Queues",
@@ -708,7 +708,7 @@
       "materials": [
         {
           "label": "ARCKHÉccbot Guide",
-          "href": "https://linnoff88-dev.github.io/arckhe-/guia/",
+          "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/",
           "note": "setup and architecture"
         },
         {
@@ -725,7 +725,7 @@
       "cta_title": "Build your queue",
       "cta_text": "Once your queue is running, you can automate social media: that's sequence 4.",
       "cta_label": "Open the ARCKHÉccbot guide",
-      "cta_href": "https://linnoff88-dev.github.io/arckhe-/guia/"
+      "cta_href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/"
     },
     "seq4-redes": {
       "nav": "4 · Social media",
@@ -878,39 +878,39 @@
       "materials": [
         {
           "label": "r7e · 7-stage reel",
-          "href": "https://linnoff88-dev.github.io/arckhe-/guia/",
+          "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/",
           "note": "the trigger model"
         },
         {
           "label": "promoavatar",
-          "href": "https://linnoff88-dev.github.io/arckhe-/guia/",
+          "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/",
           "note": "one video per audience"
         },
         {
           "label": "promoavatar3",
-          "href": "https://linnoff88-dev.github.io/arckhe-/guia/",
+          "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/",
           "note": "reach, authority, and promotion"
         },
         {
           "label": "finviral",
-          "href": "https://linnoff88-dev.github.io/arckhe-/guia/",
+          "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/",
           "note": "finance"
         },
         {
           "label": "saudeviral",
-          "href": "https://linnoff88-dev.github.io/arckhe-/guia/",
+          "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/",
           "note": "health"
         },
         {
           "label": "advviral",
-          "href": "https://linnoff88-dev.github.io/arckhe-/guia/",
+          "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/",
           "note": "law"
         }
       ],
       "cta_title": "Choose your niche",
       "cta_text": "Use finviral as a template and automate your first channel, with an approval gate during the first week.",
       "cta_label": "Open finviral",
-      "cta_href": "https://linnoff88-dev.github.io/arckhe-/guia/"
+      "cta_href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/"
     }
   }
 }

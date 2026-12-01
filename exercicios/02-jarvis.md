@@ -1,7 +1,7 @@
 # Sequência 2 — Crie o seu Jarvis (INTELECTO)
 
 **Objetivo:** ter um assistente pessoal seu, que fala pelo Telegram, lembra das conversas e tem a personalidade que você definir.
-**Base:** INTELECTO (https://linnoff88-dev.github.io/arckhe-/), curso (https://linnoff88-dev.github.io/arckhe-/) e área https://eventos.ARCKHÉ.pro/jarvis/
+**Base:** INTELECTO (https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/), curso (https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/) e área https://eventos.ARCKHÉ.pro/jarvis/
 **Pré-requisito:** a Sequência 1 feita (terminal, pastas, `.env`).
 
 ---
@@ -34,7 +34,7 @@ python3 -m unittest discover -s . -p 'test_*.py' -v
 python3 smoke.py
 ```
 
-1. Abra a página de comparaçêo do INTELECTO (https://linnoff88-dev.github.io/arckhe-/), marque os ingredientes e exporte o briefing.
+1. Abra a página de comparaçêo do INTELECTO (https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/), marque os ingredientes e exporte o briefing.
 2. Peça ao Claude Code ou ao Codex: "Construa o meu assistente a partir deste briefing e do doc/intelecto.md, com testes."
 3. Use o seu `meu-jarvis.md` para o nome, o jeito de falar e a personalidade. O token do Telegram fica só no `.env`.
 

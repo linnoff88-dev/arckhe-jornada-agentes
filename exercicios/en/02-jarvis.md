@@ -1,7 +1,7 @@
 # Sequence 2 — Create Your Jarvis (INTELECTO)
 
 **Objective:** Have a personal assistant of your own that talks through Telegram, remembers conversations, and has the personality you define.
-**Base:** INTELECTO (https://linnoff88-dev.github.io/arckhe-/), course (https://linnoff88-dev.github.io/arckhe-/) and area https://eventos.ARCKHÉ.pro/jarvis/
+**Base:** INTELECTO (https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/), course (https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/) and area https://eventos.ARCKHÉ.pro/jarvis/
 **Prerequisite:** Sequence 1 completed (terminal, folders, `.env`).
 
 ---
@@ -34,7 +34,7 @@ python3 -m unittest discover -s . -p 'test_*.py' -v
 python3 smoke.py
 ```
 
-1. Open the INTELECTO comparison page (https://linnoff88-dev.github.io/arckhe-/), tick the ingredients, and export the briefing.
+1. Open the INTELECTO comparison page (https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/), tick the ingredients, and export the briefing.
 2. Ask Claude Code or Codex: "Build my assistant from this briefing and from doc/intelecto.md, with tests."
 3. Use your `meu-jarvis.md` for the name, the way of speaking, and the personality. The Telegram token stays only in the `.env`.
 
