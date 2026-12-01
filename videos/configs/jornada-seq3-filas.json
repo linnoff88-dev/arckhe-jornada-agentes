@@ -7,9 +7,9 @@
   ],
   "github_repo": "linnoff88-dev/jornada-agentes",
   "release_tag": "video-v2.0.0",
-  "output": "/home/nmaldaner/projetos/output/jornada-agentes/seq3-filas/v1",
+  "output": "/home/nmaldaner/projetos/output/arckhe-jornada-agentes/seq3-filas/v1",
   "scene_files": {
-    "pt": "/home/nmaldaner/projetos/output/jornada-agentes/seq3-filas/roteiro/pt.json"
+    "pt": "/home/nmaldaner/projetos/output/arckhe-jornada-agentes/seq3-filas/roteiro/pt.json"
   },
   "template": "TEMPLATE-AVATAR16",
   "profile": "/home/nmaldaner/.cache/ARCKHÉccbot/perfil-heygen",

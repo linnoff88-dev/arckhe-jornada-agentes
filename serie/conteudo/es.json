@@ -29,7 +29,7 @@
     "footer": "Serie «Del chat al agente» · ARCKHÉ · contenido abierto y gratuito",
     "area": "Área del evento",
     "subtitles": "Portugués",
-    "ex_base": "https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/"
+    "ex_base": "https://github.com/linnoff88-dev/arckhe-jornada-agentes/blob/main/exercicios/"
   },
   "pages": {
     "jornada-ia": {
@@ -718,7 +718,7 @@
         },
         {
           "label": "Cola caseira",
-          "href": "https://github.com/linnoff88-dev/jornada-agentes/blob/main/ferramentas/fila-caseira.sh",
+          "href": "https://github.com/linnoff88-dev/arckhe-jornada-agentes/blob/main/ferramentas/fila-caseira.sh",
           "note": "la idea en 30 líneas"
         }
       ],

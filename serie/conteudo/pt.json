@@ -29,7 +29,7 @@
     "footer": "Série \"Do chat ao agente\" · ARCKHÉ · conteúdo aberto e gratuito",
     "area": "Área do evento",
     "subtitles": "Português",
-    "ex_base": "https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/"
+    "ex_base": "https://github.com/linnoff88-dev/arckhe-jornada-agentes/blob/main/exercicios/"
   },
   "pages": {
     "jornada-ia": {
@@ -334,7 +334,7 @@
       "materials": [
         {"label": "Guia do ARCKHÉccbot", "href": "https://linnoff88-dev.github.io/arckhe-/guia/", "note": "instalaçêo e arquitetura"},
         {"label": "Curso ARCKHÉCCBOT", "href": "https://eventos.ARCKHÉ.pro/ARCKHÉccbot.html", "note": "com o fluxo promoavatar"},
-        {"label": "Fila caseira", "href": "https://github.com/linnoff88-dev/jornada-agentes/blob/main/ferramentas/fila-caseira.sh", "note": "a ideia em 30 linhas"}
+        {"label": "Fila caseira", "href": "https://github.com/linnoff88-dev/arckhe-jornada-agentes/blob/main/ferramentas/fila-caseira.sh", "note": "a ideia em 30 linhas"}
       ],
       "cta_title": "Monte a sua fila",
       "cta_text": "Com a fila de pé, dá para colocar as redes sociais no automático: a sequência 4.",
