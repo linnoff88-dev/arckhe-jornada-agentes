@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Do chat ao criador de agentes](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/)
+[![Do chat ao criador de agentes](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/index.html)
 
 ## O que é
 
@@ -20,8 +20,8 @@ A ordem importa: sem a sequência 1, as outras não ficam de pé. Sem milagre: o
 |---|---|---|---|
 | 1 | Do chat para o terminal (OSWork) | [exercicios/01-oswork.md](exercicios/01-oswork.md) | [curso](https://linnoff88-dev.github.io/arckhe-jornada-agentes/oswork-quick/) · [área](https://linnoff88-dev.github.io/arckhe-jornada-agentes/oswork/) |
 | 2 | Crie o seu Jarvis (INTELECTO) | [exercicios/02-jarvis.md](exercicios/02-jarvis.md) | [INTELECTO](https://linnoff88-dev.github.io/arckhe-jornada-agentes/intelecto/) · [curso](https://linnoff88-dev.github.io/arckhe-jornada-agentes/intelecto-curso/) · [área](https://linnoff88-dev.github.io/arckhe-jornada-agentes/jarvis/) |
-| 3 | Filas de agentes (arckheccbot) | [exercicios/03-filas.md](exercicios/03-filas.md) | [guia](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) · [curso](https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckheccbot.html) |
-| 4 | Redes sociais no automático | [exercicios/04-redes.md](exercicios/04-redes.md) | [reel7etapas](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) · [promoavatar](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) · [promoavatar3](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) · [finviral](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) · [saudeviral](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) · [advviral](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) |
+| 3 | Filas de agentes (arckheccbot) | [exercicios/03-filas.md](exercicios/03-filas.md) | [guia](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/index.html) · [curso](https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckheccbot.html) |
+| 4 | Redes sociais no automático | [exercicios/04-redes.md](exercicios/04-redes.md) | [reel7etapas](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/index.html) · [promoavatar](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/index.html) · [promoavatar3](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/index.html) · [finviral](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/index.html) · [saudeviral](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/index.html) · [advviral](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/index.html) |
 
 Página da série: https://linnoff88-dev.github.io/arckhe-jornada-agentes/do-chat-ao-agente/
 
@@ -52,4 +52,4 @@ videos/roteiros.md     roteiros dos 5 vídeos
 
 ---
 
-Tudo aberto e gratuito no **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-jornada-agentes)**.
+Tudo aberto e gratuito no **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/index.html)**.
