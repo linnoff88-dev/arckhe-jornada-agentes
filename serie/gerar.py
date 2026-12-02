@@ -15,9 +15,9 @@ ORDEM = ["jornada-ia", "seq1-oswork", "seq2-jarvis", "seq3-filas", "seq4-redes"]
 LANGS = ["pt", "en", "es"]
 BASE = "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/serie/"
 EX_DIR = {"pt": "", "en": "en/", "es": "es/"}
-AREA = {"pt": "https://eventos.ARCKHÉ.pro/do-chat-ao-agente/",
-        "en": "https://eventos.ARCKHÉ.pro/do-chat-ao-agente/en/",
-        "es": "https://eventos.ARCKHÉ.pro/do-chat-ao-agente/es/"}
+AREA = {"pt": "https://eventos.ARCKHÉ AI/do-chat-ao-agente/",
+        "en": "https://eventos.ARCKHÉ AI/do-chat-ao-agente/en/",
+        "es": "https://eventos.ARCKHÉ AI/do-chat-ao-agente/es/"}
 ICON = {"jornada-ia": "🧭", "seq1-oswork": "💻", "seq2-jarvis": "🧠", "seq3-filas": "📋", "seq4-redes": "📣"}
 
 CSS = (AQUI / "estilo.css").read_text(encoding="utf-8")
@@ -143,7 +143,7 @@ def pagina(pid, lang, C, roteiro, videos):
 
     mats = "".join(f'<a class="card mat" href="{m["href"]}" target="_blank" rel="noopener"><h3>{m["label"]} →</h3><p>{m["note"]}</p></a>'
                    for m in P["materials"])
-    mats += f'<a class="card mat" href="{AREA[lang]}" target="_blank" rel="noopener"><h3>{ui["area"]} →</h3><p>eventos.ARCKHÉ.pro</p></a>' if pid != "jornada-ia" else ""
+    mats += f'<a class="card mat" href="{AREA[lang]}" target="_blank" rel="noopener"><h3>{ui["area"]} →</h3><p>eventos.ARCKHÉ AI</p></a>' if pid != "jornada-ia" else ""
 
     prev = f'<a class="pn" href="{link(ORDEM[i-1])}"><small>← {ui["prev"]}</small><b>{C["pages"][ORDEM[i-1]]["nav"]}</b></a>' if i > 0 else "<span></span>"
     nxt = f'<a class="pn dir" href="{link(ORDEM[i+1])}"><small>{ui["next"]} →</small><b>{C["pages"][ORDEM[i+1]]["nav"]}</b></a>' if i < len(ORDEM) - 1 else "<span></span>"

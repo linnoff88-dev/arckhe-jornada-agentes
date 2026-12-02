@@ -1,7 +1,7 @@
 # Sequence 3 — Agent Queues (ARCKHÉccbot)
 
 **Objective:** Send several tasks, step away, and find the work done, with an approval gate where you’re needed.
-**Based on:** ARCKHÉccbot (https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) and course https://eventos.ARCKHÉ.pro/ARCKHÉccbot.html
+**Based on:** ARCKHÉccbot (https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) and course https://eventos.ARCKHÉ AI/ARCKHÉccbot.html
 **Prerequisite:** Sequences 1 and 2.
 
 ---

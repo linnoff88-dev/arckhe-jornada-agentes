@@ -1,7 +1,7 @@
 # Sequência 2 — Crie o seu Jarvis (INTELECTO)
 
 **Objetivo:** ter um assistente pessoal seu, que fala pelo Telegram, lembra das conversas e tem a personalidade que você definir.
-**Base:** INTELECTO (https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/), curso (https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/) e área https://eventos.ARCKHÉ.pro/jarvis/
+**Base:** INTELECTO (https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/), curso (https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/) e área https://eventos.ARCKHÉ AI/jarvis/
 **Pré-requisito:** a Sequência 1 feita (terminal, pastas, `.env`).
 
 ---

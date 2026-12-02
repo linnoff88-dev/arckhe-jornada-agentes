@@ -81,7 +81,7 @@
       "materials": [
         {"label": "Guia da Jornada dos Agentes", "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/", "note": "os 23 exercícios em um lugar"},
         {"label": "OSWork Quick", "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/", "note": "o primeiro degrau, em sete aulas"},
-        {"label": "Área Do chat ao agente", "href": "https://eventos.ARCKHÉ.pro/do-chat-ao-agente/", "note": "eventos ARCKHÉ"},
+        {"label": "Área Do chat ao agente", "href": "https://eventos.ARCKHÉ AI/do-chat-ao-agente/", "note": "eventos ARCKHÉ"},
         {"label": "Repositório no GitHub", "href": "https://github.com/linnoff88-dev/arckhe-jornada-agentes", "note": "exercícios e fila caseira"}
       ],
       "cta_title": "Comece hoje pela sequência 1",
@@ -176,7 +176,7 @@
         {"label": "OSWork Quick", "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/", "note": "o caminho curto, em sete aulas"},
         {"label": "OSWork v6.2", "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/", "note": "passo a passo para iniciantes, com cmd e VPS"},
         {"label": "Vídeos do OSWork no terminal", "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/videos/", "note": "a aula em vídeo"},
-        {"label": "Área OSWork", "href": "https://eventos.ARCKHÉ.pro/oswork/", "note": "eventos ARCKHÉ"}
+        {"label": "Área OSWork", "href": "https://eventos.ARCKHÉ AI/oswork/", "note": "eventos ARCKHÉ"}
       ],
       "cta_title": "Abra o terminal hoje",
       "cta_text": "Esse é o degrau que destrava o Jarvis, as filas e as redes no automático. Crie a sua primeira pasta e dê a primeira tarefa para o seu agente.",
@@ -257,7 +257,7 @@
         {"label": "INTELECTO", "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/", "note": "o projeto e a instalaçêo"},
         {"label": "Curso INTELECTO", "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/", "note": "como ele funciona por dentro"},
         {"label": "Vídeos da instalaçêo", "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/videos/", "note": "passo a passo em vídeo"},
-        {"label": "Área JARVIS", "href": "https://eventos.ARCKHÉ.pro/jarvis/", "note": "eventos ARCKHÉ"}
+        {"label": "Área JARVIS", "href": "https://eventos.ARCKHÉ AI/jarvis/", "note": "eventos ARCKHÉ"}
       ],
       "cta_title": "Instale o seu e dê um nome a ele",
       "cta_text": "O próximo passo é dar trabalho de verdade para ele: filas de tarefas, na sequência 3.",
@@ -333,7 +333,7 @@
       ],
       "materials": [
         {"label": "Guia do ARCKHÉccbot", "href": "https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/", "note": "instalaçêo e arquitetura"},
-        {"label": "Curso ARCKHÉCCBOT", "href": "https://eventos.ARCKHÉ.pro/ARCKHÉccbot.html", "note": "com o fluxo promoavatar"},
+        {"label": "Curso ARCKHÉCCBOT", "href": "https://eventos.ARCKHÉ AI/ARCKHÉccbot.html", "note": "com o fluxo promoavatar"},
         {"label": "Fila caseira", "href": "https://github.com/linnoff88-dev/arckhe-jornada-agentes/blob/main/ferramentas/fila-caseira.sh", "note": "a ideia em 30 linhas"}
       ],
       "cta_title": "Monte a sua fila",

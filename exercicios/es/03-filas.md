@@ -1,7 +1,7 @@
 # Secuencia 3 — Colas de agentes (ARCKHÉccbot)
 
 **Objetivo:** enviar varias tareas, alejarte y encontrar el trabajo hecho, con una puerta de aprobación cuando te necesite.
-**Base:** ARCKHÉccbot (https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) y curso https://eventos.ARCKHÉ.pro/ARCKHÉccbot.html
+**Base:** ARCKHÉccbot (https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) y curso https://eventos.ARCKHÉ AI/ARCKHÉccbot.html
 **Requisito previo:** Secuencias 1 y 2.
 
 ---
