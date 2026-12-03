@@ -18,9 +18,9 @@ Order matters: without sequence 1, the others cannot stand. No miracles: the sys
 
 | # | Sequence | Exercises | Based on |
 |---|---|---|---|
-| 1 | From chat to the terminal (OSWork) | [exercicios/en/01-oswork.md](exercicios/en/01-oswork.md) | [course](https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/) · [area](https://eventos.ARCKHÉ AI/oswork/) |
-| 2 | Build your Jarvis (INTELECTO) | [exercicios/en/02-jarvis.md](exercicios/en/02-jarvis.md) | [INTELECTO](https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/) · [course](https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/) · [area](https://eventos.ARCKHÉ AI/jarvis/) |
-| 3 | Agent queues (ARCKHÉccbot) | [exercicios/en/03-filas.md](exercicios/en/03-filas.md) | [guide](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) · [course](https://eventos.ARCKHÉ AI/ARCKHÉccbot.html) |
+| 1 | From chat to the terminal (OSWork) | [exercicios/en/01-oswork.md](exercicios/en/01-oswork.md) | [course](https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/) · [area](https://linnoff88-dev.github.io/arckhe-ai/) |
+| 2 | Build your Jarvis (INTELECTO) | [exercicios/en/02-jarvis.md](exercicios/en/02-jarvis.md) | [INTELECTO](https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/) · [course](https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/) · [area](https://linnoff88-dev.github.io/arckhe-ai/) |
+| 3 | Agent queues (ARCKHÉccbot) | [exercicios/en/03-filas.md](exercicios/en/03-filas.md) | [guide](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) · [course](https://linnoff88-dev.github.io/arckhe-ai/) |
 | 4 | Social media on autopilot | [exercicios/en/04-redes.md](exercicios/en/04-redes.md) | [reel7etapas](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) · [promoavatar](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) · [promoavatar3](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) · [finviral](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) · [saudeviral](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) · [advviral](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) |
 
 Series page: https://eventos.ARCKHÉ AI/do-chat-ao-agente/en/
@@ -52,4 +52,4 @@ videos/roteiros.md     scripts of the 5 videos
 
 ---
 
-Everything open and free at **[ARCKHÉ AI](https://ARCKHÉ AI)**.
+Everything open and free at **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)**.
