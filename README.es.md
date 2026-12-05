@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Del chat al creador de agentes](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/es/)
+[![Del chat al creador de agentes](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/)](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/es/)
 
 ## Qué es
 
@@ -18,8 +18,8 @@ El orden importa: sin la secuencia 1, las demás no se sostienen. Sin milagros: 
 
 | # | Secuencia | Ejercicios | Base |
 |---|---|---|---|
-| 1 | Del chat a la terminal (OSWork) | [exercicios/es/01-oswork.md](exercicios/es/01-oswork.md) | [curso](https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/) · [área](https://linnoff88-dev.github.io/arckhe-ai/) |
-| 2 | Crea tu Jarvis (INTELECTO) | [exercicios/es/02-jarvis.md](exercicios/es/02-jarvis.md) | [INTELECTO](https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/) · [curso](https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/) · [área](https://linnoff88-dev.github.io/arckhe-ai/) |
+| 1 | Del chat a la terminal (OSWork) | [exercicios/es/01-oswork.md](exercicios/es/01-oswork.md) | [curso](https://linnoff88-dev.github.io/arckhe-jornada-agentes/) · [área](https://linnoff88-dev.github.io/arckhe-ai/) |
+| 2 | Crea tu Jarvis (INTELECTO) | [exercicios/es/02-jarvis.md](exercicios/es/02-jarvis.md) | [INTELECTO](https://linnoff88-dev.github.io/arckhe-jornada-agentes/) · [curso](https://linnoff88-dev.github.io/arckhe-jornada-agentes/) · [área](https://linnoff88-dev.github.io/arckhe-ai/) |
 | 3 | Colas de agentes (ARCKHÉccbot) | [exercicios/es/03-filas.md](exercicios/es/03-filas.md) | [guía](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) · [curso](https://linnoff88-dev.github.io/arckhe-ai/) |
 | 4 | Redes sociales en automático | [exercicios/es/04-redes.md](exercicios/es/04-redes.md) | [reel7etapas](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) · [promoavatar](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) · [promoavatar3](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) · [finviral](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) · [saudeviral](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) · [advviral](https://linnoff88-dev.github.io/arckhe-jornada-agentes/guia/) |
 
@@ -39,7 +39,7 @@ echo "Enumera 3 riesgos de dejar un agente funcionando solo." > fila/entrada/02.
 
 ## Videos
 
-Cinco videos (apertura + uno por secuencia), cada uno con su página explicativa en [serie/](https://linnoff88-dev.github.io/arckhe-jornada-agentes/arckhe-/serie/jornada-ia/es/) (PT/EN/ES). Guiones (en portugués): [videos/roteiros.md](videos/roteiros.md).
+Cinco videos (apertura + uno por secuencia), cada uno con su página explicativa en [serie/](https://linnoff88-dev.github.io/arckhe-jornada-agentes/serie/jornada-ia/es/) (PT/EN/ES). Guiones (en portugués): [videos/roteiros.md](videos/roteiros.md).
 
 ## Estructura
 
